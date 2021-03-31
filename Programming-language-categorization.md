@@ -1,6 +1,6 @@
 # Programming language categorization 
 
-A categorization, among many possible categorizations
+A categorization, among many possible categorizations: Typing discipline x Orientation
 
 |               | Object-Oriented   | Functional |              
 |-----          |         -----     | -- |
