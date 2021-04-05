@@ -12,7 +12,7 @@ The concepts are presented in alphabetical order.
 
 ### Example
 **Relational algebra** is an example of **data abstraction**. Modelling data as relations gives us lot of power:
-
+ 
 1. We express advanced data manipulation operations with well-defined relational algebra operators
 1. An implementation of relational algebra operators is applicable to all exemplars of data. 
 
@@ -64,22 +64,22 @@ An identity is not the same as a name.
 ### Example
 
 ~~~clojure
-(def yehonathan (atom nil))
+(def john (atom nil))
 
-(def yehonathan-state-on-march-2021
-     {:age 42  ;; No kidding!
-      :firstName "Yehonathan"
-      :lastName "Sharvit"})
+(def john-state-on-march-2021
+     {:age 42  
+      :firstName "John"
+      :lastName "Doe"})
   
-(reset! yehonathan yehonathan-state-on-march-2021)
+(reset! john john-state-on-march-2021)
 ~~~
 
 Let's describe exactly what happens in this code snippet in terms of name, identity, state and value:
 
-1. `yehonathan` is a name that refers to an identity
+1. `john` is a name that refers to an identity
 1. The identity is represented as an [atom](https://clojuredocs.org/clojure.core/atom)
-1. The map with the fields `age=42`, `firstName="Yehonathan"` and `lastName="Sharvit"` is a value
-1. After calling `(reset! yehonathan ...)`, the state of the identity referred by the name `yehonathan` is the map with the fields `age=42`, `firstName="Yehonathan"` and `lastName="Sharvit"`.
+1. The map with the fields `age=42`, `firstName="John"` and `lastName="Doe"` is a value
+1. After calling `(reset! john ...)`, the state of the identity referred by the name `john` is the map with the fields `age=42`, `firstName="John"` and `lastName="Doe"`.
 
 ### See also
 State, Value
