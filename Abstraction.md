@@ -14,4 +14,4 @@ Representing data with **maps** ("just use maps") is a **data abstraction**. The
 Moreover, there is a well-defined algebra of maps  applicable to any data represented with maps.
 
 ### See also
-Concretion
+[[Concretion]]
