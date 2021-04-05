@@ -13,7 +13,7 @@ A more abstract way to handle dependency between entities is to invoke code by *
 
 ### In Clojure
 
-In a sense, Clojure idiom *just use maps* is an application of the Dependency Inversion Principle to **data**. Representing data with a data class or a data record is a **concretion**: The only way to access data is via the class methods or record members.
+In a sense, the Clojure idiom *just use maps* is an application of the Dependency Inversion Principle to **data**. Representing data with a data class or a data record is a **concretion**: The only way to access data is via the class methods or record members.
 
 When we access data through the methods of an interface, it's a bit less concrete. But still, we can access data only through the methods defined in the interface.
 
