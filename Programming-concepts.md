@@ -6,7 +6,7 @@ This glossary is an attempt to make DOP better understood in the global communit
 
 The concepts are presented in alphabetical order.
 
-## 1. Abstraction
+## Abstraction
 ### Definition
 **Abstraction** is about drawing from a set of **exemplars** some **essential** thing.
 
@@ -24,7 +24,7 @@ Moreover, there is a well-defined algebra of maps  applicable to any data repres
 ### See also
 Concretion
 
-## 2. Concretion
+## Concretion
 ### Definition
 
 **Concretion** is when in order to use something we need a **concrete** knowledge about the thing.
@@ -54,7 +54,7 @@ A more abstract (less concrete) way to represent data is with generic maps. In o
 ### See also
 Abstraction
 
-## 3. Identity
+## Identity
 ### Definition
 
 **Identity** is a **stable** logical entity that humans or programs associate with a series of different **values** over **time**.
@@ -84,7 +84,7 @@ Let's describe exactly what happens in this code snippet in terms of name, ident
 ### See also
 State, Value
 
-## 4. Information
+## Information
 ### Definition
 **Information** is what you **know** about something that happened in the **world**.
 
@@ -96,7 +96,7 @@ Information **accretes**, it just keeps accumulating.
 
 The best way to grapple information is by using names.
 
-## 5. Loose coupling
+## Loose coupling
 ### Definition
 
 A system is **loosely coupled** when its components have little knowledge of the internals of other components.
@@ -121,7 +121,7 @@ Compare that with functions that receive a record (or a data class) as an argume
 
 Abstraction, Concretion
 
-## 6. Maybe
+## Maybe
 ### Definition
 Nothing is of type _maybe_ something.
 
@@ -134,7 +134,7 @@ What makes sense is to say: in this map (that aggregates data about a person), t
 
 Even more precise: this function receives as an argument a map where the social security number is maybe a string.
 
-## 7. Names
+## Names
 ### Definition
 **Names** are a fundamental property of information. However, in statically-typed languages, names compile away. There exist at compile time but not a run time.
 
@@ -147,7 +147,7 @@ In a map, field names are first-class.
 
 Concretion, Loose-coupling
 
-## 8. State
+## State
 ### Definition
 The **state** of an identity is the value **currently** associated with this identity.
 
@@ -158,7 +158,7 @@ An identity is not a state. An identity has a state at any point in time.
 ### See also
 Identity, Value
 
-## 9. Value
+## Value
 ### Definition
 A **value** is something that doesn't change. A value is inherently **immutable**.
 
