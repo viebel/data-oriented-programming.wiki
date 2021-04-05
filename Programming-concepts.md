@@ -1,6 +1,4 @@
-Here are 9 fundamental general concepts about programming.
-
-**Data-Oriented programming** (DOP), as a language-agnostic paradigm, is founded on a certain understanding (interpretation?) of those concepts.
+**Data-Oriented programming** (DOP), as a language-agnostic paradigm, is founded on a certain understanding (interpretation?) of some programming related concepts.
 
 This glossary is an attempt to make DOP better understood in the global community of developers and to explain how DOP differs from Object-Oriented programming and functional programming.
 
