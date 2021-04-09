@@ -11,6 +11,7 @@
 ## Approach to data
 |                   | Separate code from data | Generic data structures | Immutable data |              
 |-----              |         -----           | --                      | --             |
+| **LISP**          | ✔                       | ✔                       | ✔              |
 | **Clojure**       | ✔                       | ✔                       | ✔              |
 | **Elixir**        | ✔                       | ✔                       | ✔              |
 | **JavaScript**    | ✔                       | ✔                       | ✘              |
@@ -18,6 +19,6 @@
 | **Python**        | ✔                       | ✔                       | ✘              |
 | **Haskell**       | ✔                       | ✘                       | ✔              |
 | **JavaScript**    | ✔                       | ✘                       | ✔              |
-| **Java**          | ✘                       | ✘                       | ✔              |
-| **C#**            | ✘                       | ✘                       | ✔              |
-| **C++**           | ✘                       | ✘                       | ✔              |
+| **Java**          | ✘                       | ✘                       | ✘              |
+| **C#**            | ✘                       | ✘                       | ✘              |
+| **C++**           | ✘                       | ✘                       | ✘              |
