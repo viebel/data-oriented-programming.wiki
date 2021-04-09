@@ -40,6 +40,8 @@ Two identities might have the same attributes and be different.
 
 A single identity might have different attributes at two different points in time.
 
+Compare with [Ship of Theseus](https://en.wikipedia.org/wiki/Ship_of_Theseus).
+
 ### Examples
 
 ### Traditional OOP
