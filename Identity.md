@@ -1,11 +1,52 @@
-## Identity
+## Identity (a.k.a Object)
 ### Definition
 
-**Identity** is a **stable** logical entity that humans or programs associate with a series of different **values** over **time**.
+**Identity** is a **stable** logical entity that humans or programs associate with a series of attributes attributes over **time**. 
 
-An identity is not the same as a name.
+At a given point in time, the state of an identity is the value of its attributes.
 
-### Example
+### Properties
+
+#### Identities can be changed
+
+Changing an identity means changing the value of its current state.
+
+#### Identities have state
+
+At a given point in time, the state of an identity is the value of its attributes.
+
+#### Identities can be shared
+
+This is crucial to know whether an object is shared or not. This is because a change made to the object by one sharer will be visible to the other sharer.
+
+An object might be shared by:
+
+- Functions in the same thread
+- Threads in the same process
+- Processes in the same machine
+- Machines in the same cluster
+- Different Clusters
+
+#### Identities can be created and destroyed
+
+
+#### Equality between identities is not value-based
+
+Two identities might have the same attributes and be different.
+
+A single identity might have different attributes at two different points in time.
+
+### Examples
+
+### Traditional OOP
+
+In traditional OOP (e.g. Java, C#, C++) , we usually represent an identity with an object. 
+
+The problem with this approach is that we don't have access to the state of the object outside the context of the object. We can only access an attribute of the object (via member fields).
+
+#### Clojure's atom
+
+In Clojure, we usually represent an identity with an [atom](https://clojuredocs.org/clojure.core/atom).
 
 ~~~clojure
 (def john (atom nil))
