@@ -5,6 +5,10 @@
 
 At a given point in time, the state of an identity is the value of its attributes.
 
+Most programs deal with identity. We might even claim that:
+
+> Programming is identity-oriented mathematics
+
 ### Properties
 
 #### Identities can be changed
