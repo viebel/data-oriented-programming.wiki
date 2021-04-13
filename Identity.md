@@ -1,9 +1,10 @@
-## Identity (a.k.a Object)
+## Identity (a.k.a Object, Entity)
 ### Definition
 
-**Identity** is a **stable** logical entity that humans or programs associate with a series of attributes attributes over **time**. 
+An **identity** is a **stable** logical entity that humans or programs associate with a series of attributes attributes over **time**. An identity represents a thread of continuity, though its attributes may change.
 
-At a given point in time, the state of an identity is the value of its attributes.
+
+At a given point in time, the [[state]] of an identity is the value of its attributes.
 
 Most programs deal with identity. We might even claim that:
 
@@ -11,19 +12,19 @@ Most programs deal with identity. We might even claim that:
 
 ### Properties
 
-#### Identities can be changed
-
-Changing an identity means changing the value of its current state.
-
 #### Identities have state
 
 At a given point in time, the state of an identity is the value of its attributes.
 
+#### Identity state can be changed
+
+Changing the state of an identity means changing the value of one or more of its attributes.
+
 #### Identities can be shared
 
-This is crucial to know whether an object is shared or not. This is because a change made to the object by one sharer will be visible to the other sharer.
+This is crucial to know whether an identity is shared or not. This is because a change made to the identity by one sharer will be visible to the other sharer.
 
-An object might be shared by:
+An identity might be shared by:
 
 - Functions in the same thread
 - Threads in the same process
@@ -36,9 +37,9 @@ An object might be shared by:
 
 #### Equality between identities is not value-based
 
-Two identities might have the same attributes and be different.
+Two identities might have the exact same attribute values and be different.
 
-A single identity might have different attributes at two different points in time.
+A single identity might have different attribute values at two different points in time.
 
 Compare with [Ship of Theseus](https://en.wikipedia.org/wiki/Ship_of_Theseus).
 
@@ -48,7 +49,7 @@ Compare with [Ship of Theseus](https://en.wikipedia.org/wiki/Ship_of_Theseus).
 
 In traditional OOP (e.g. Java, C#, C++) , we usually represent an identity with an object. 
 
-The problem with this approach is that we don't have access to the state of the object outside the context of the object. We can only access an attribute of the object (via member fields).
+The problem with this approach is that we don't have access to the state of the object (the aggregated values of all its attributes) outside the context of the object. We can only access an attribute of the object (via member fields).
 
 #### Clojure's atom
 
