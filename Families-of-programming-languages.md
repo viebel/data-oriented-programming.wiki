@@ -1,6 +1,6 @@
-# Programming language categorization 
+# Families of programming languages
 
-## Typing discipline x Orientation
+## Typing discipline and Orientation
 
 |               | Object-Oriented   | Functional |              
 |-----          |         -----     | -- |
