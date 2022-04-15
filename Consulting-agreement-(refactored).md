@@ -1,4 +1,4 @@
-# CONSULTING AGREEMENT (Effective Date, Company, Consultant)
+# CONSULTING AGREEMENT (Effective Date, Company, Consultant, Fee)
 
 [Introduction(`<Effective Date>`, `<Company>`, `<Consultant>`)](https://github.com/viebel/data-oriented-programming/wiki/Consulting-agreement-intro)
 
