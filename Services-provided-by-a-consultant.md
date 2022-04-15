@@ -3,7 +3,7 @@
 1. During the [Term](https://github.com/viebel/data-oriented-programming/wiki/Agreement-terms) the Consultant shall be responsible for providing the services set out in [Exhibit A](https://github.com/viebel/data-oriented-programming/wiki/Exhibit-A) 
 according to the [instructions](https://github.com/viebel/data-oriented-programming/wiki/Instruction-for-providing-services).
 
-2. The Consultant warrants that he/she has pexpertise](https://github.com/viebel/data-oriented-programming/wiki/Expertise).
+2. The Consultant warrants that they have [expertise](https://github.com/viebel/data-oriented-programming/wiki/Expertise).
 
 3. The Consultant shall render the Services in a diligent manner and at a high professional standard for the benefit of the Company and shall perform and discharge well and faithfully, with devotion, honesty and fidelity, its obligations hereunder, and comply with applicable law pertaining to the Services and with all the Company’s policies, procedures and objectives, as may be reasonably determined by the Company from time to time.
 
