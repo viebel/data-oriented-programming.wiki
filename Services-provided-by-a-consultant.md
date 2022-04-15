@@ -9,6 +9,6 @@ according to the [instructions](https://github.com/viebel/data-oriented-programm
 
 4. The Services shall be provided [solely](https://github.com/viebel/data-oriented-programming/wiki/Solely) by the consultant.
 
-5. The Consultant represents that there is no contractual or other legal restriction preventing or limiting it from entering into this Agreement or performing any of its obligations hereunder and no third party consent is required for it to enter into this Agreement and provide the Services. The Consultant shall immediately and without delay inform the Company of any affairs and/or matters that might constitute a conflict of interest with the Services to Company and/or the interests of the Company.
+5. The Consultant represents that there is no [contractual restriction](https://github.com/viebel/data-oriented-programming/wiki/Contractual-restrictions). The Consultant shall [handle conflict of interest](https://github.com/viebel/data-oriented-programming/wiki/Dealing-with-conflict-of-interest) in case there is one.
 
 6. The Consultant will not act or attempt to act or represent itself directly or by implication as an agent of the Company or in any manner assume or create, or attempt to create, any obligation on behalf of, or in the name of the Company, without the Company’s prior written consent. Without limiting the foregoing, the Consultant will not have any right or authority to commit, obligate or bind the Company.
