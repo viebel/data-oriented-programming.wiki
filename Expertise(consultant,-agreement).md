@@ -1,1 +1,0 @@
-`<Consultant>` warrants that they have the necessary experience, talent, expertise, knowledge and capability to carry out their obligations and undertakings under `<Agreement>` and all documents and agreements ancillary hereto.
