@@ -1,6 +1,6 @@
 # Services
 
-1. During the Term (as defined below) the Consultant shall be responsible for providing the services set out in Exhibit A 
+1. During the [Term](https://github.com/viebel/data-oriented-programming/wiki/Agreement-terms) the Consultant shall be responsible for providing the services set out in [Exhibit A](https://github.com/viebel/data-oriented-programming/wiki/Exhibit-A) 
 according to the [instructions](https://github.com/viebel/data-oriented-programming/wiki/Instruction-for-providing-services).
 
 2. The Consultant warrants that he/she has the necessary experience, talent, expertise, knowledge and capability to carry out his obligations and undertakings under this Agreement and all documents and agreements ancillary hereto.
