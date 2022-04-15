@@ -2,7 +2,7 @@
 
 [Introduction(`<Effective Date>`, `<Company>`, `<Consultant>`)](https://github.com/viebel/data-oriented-programming/wiki/Consulting-agreement-intro)
 
-The consultant should provide [services](https://github.com/viebel/data-oriented-programming/wiki/Services-provided-by-a-consultant).
+The consultant shall provide [services](https://github.com/viebel/data-oriented-programming/wiki/Services-provided-by-a-consultant).
 
 ## 2. Independent Contractor; Indemnity
 
