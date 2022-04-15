@@ -1,0 +1,1 @@
+The Consultant represents that there is no contractual or other legal restriction preventing or limiting it from entering into this Agreement or performing any of its obligations hereunder and no third party consent is required for it to enter into this Agreement and provide the Services. 
