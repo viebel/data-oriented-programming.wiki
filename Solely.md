@@ -1,0 +1,1 @@
+The Services shall be provided and performed solely by the Consultant. The Consultant shall not assign, sub-contract or delegate the performance of the Services or any part thereof to any other person or entity, without the prior written consent of the Company.
