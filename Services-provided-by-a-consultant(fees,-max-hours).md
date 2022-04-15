@@ -1,6 +1,6 @@
 # Services
 
-1. During the [term](https://github.com/viebel/data-oriented-programming/wiki/Agreement-terms), the Consultant shall be responsible for providing the services set out in [Exhibit A](https://github.com/viebel/data-oriented-programming/wiki/Exhibit-A) 
+1. During the [term](https://github.com/viebel/data-oriented-programming/wiki/Agreement-terms), the Consultant shall be responsible for providing the services set out in [Exhibit A](https://github.com/viebel/data-oriented-programming/wiki/Exhibit-A)(`fees`, `max hours`)
 according to the [instructions](https://github.com/viebel/data-oriented-programming/wiki/Instruction-for-providing-services).
 
 2. The Consultant warrants that they have [expertise](https://github.com/viebel/data-oriented-programming/wiki/Expertise).
