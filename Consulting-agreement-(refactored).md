@@ -1,8 +1,8 @@
-# CONSULTING AGREEMENT (Effective Date, Company, Consultant, Fee)
+# CONSULTING AGREEMENT (Effective Date, Company, Consultant, Fee, Max hours)
 
-[Introduction(`<Effective Date>`, `<Company>`, `<Consultant>`)](https://github.com/viebel/data-oriented-programming/wiki/Consulting-agreement-intro)
+[Introduction(`Effective Date`, `Company`, `Consultant`)](https://github.com/viebel/data-oriented-programming/wiki/Consulting-agreement-intro)
 
-The consultant shall provide [services](https://github.com/viebel/data-oriented-programming/wiki/Services-provided-by-a-consultant).
+The consultant shall provide [services](https://github.com/viebel/data-oriented-programming/wiki/Services-provided-by-a-consultant)(`Fee`, `Max hours`).
 
 ## 2. Independent Contractor; Indemnity
 
