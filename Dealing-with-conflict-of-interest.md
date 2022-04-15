@@ -1,0 +1,1 @@
+The Consultant shall immediately and without delay inform the Company of any affairs and/or matters that might constitute a conflict of interest with the Services to Company and/or the interests of the Company.
