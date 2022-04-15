@@ -1,6 +1,7 @@
 # Services
 
-1. During the Term (as defined below) the Consultant shall be responsible for providing the services set out in Exhibit A hereto (the “Services”). The Consultant shall provide the Services as instructed by, and shall report to the officer set forth in Exhibit A (the “Supervising Officer”) or anyone designated for such purpose by the Supervising Officer, in a diligent, professional and faithful manner.
+1. During the Term (as defined below) the Consultant shall be responsible for providing the services set out in Exhibit A 
+according to the [instructions[(https://github.com/viebel/data-oriented-programming/wiki/Instruction-for-providing-services).
 
 2. The Consultant warrants that he/she has the necessary experience, talent, expertise, knowledge and capability to carry out his obligations and undertakings under this Agreement and all documents and agreements ancillary hereto.
 
