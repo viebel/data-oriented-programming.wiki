@@ -7,7 +7,7 @@ according to the [instructions](https://github.com/viebel/data-oriented-programm
 
 3. The Consultant shall render the Services in a [professional](https://github.com/viebel/data-oriented-programming/wiki/Professionalism) way.
 
-4. The Services shall be provided and performed solely by the Consultant. The Consultant shall not assign, sub-contract or delegate the performance of the Services or any part thereof to any other person or entity, without the prior written consent of the Company.
+4. The Services shall be provided [solely](https://github.com/viebel/data-oriented-programming/wiki/Solely) by the consultant.
 
 5. The Consultant represents that there is no contractual or other legal restriction preventing or limiting it from entering into this Agreement or performing any of its obligations hereunder and no third party consent is required for it to enter into this Agreement and provide the Services. The Consultant shall immediately and without delay inform the Company of any affairs and/or matters that might constitute a conflict of interest with the Services to Company and/or the interests of the Company.
 
