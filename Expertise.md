@@ -1,1 +1,0 @@
-The Consultant warrants that he/she has the necessary experience, talent, expertise, knowledge and capability to carry out his obligations and undertakings under this Agreement and all documents and agreements ancillary hereto.
