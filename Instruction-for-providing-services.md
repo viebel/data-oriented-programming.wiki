@@ -1,0 +1,1 @@
+The Consultant shall provide the Services as instructed by, and shall report to the officer set forth in Exhibit A (the “Supervising Officer”) or anyone designated for such purpose by the Supervising Officer, in a diligent, professional and faithful manner.
