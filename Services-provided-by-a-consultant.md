@@ -11,4 +11,4 @@ according to the [instructions](https://github.com/viebel/data-oriented-programm
 
 5. The Consultant represents that there is no [contractual restriction](https://github.com/viebel/data-oriented-programming/wiki/Contractual-restrictions). The Consultant shall [handle conflict of interest](https://github.com/viebel/data-oriented-programming/wiki/Dealing-with-conflict-of-interest) in case there is one.
 
-6. The Consultant will not act or attempt to act or represent itself directly or by implication as an agent of the Company or in any manner assume or create, or attempt to create, any obligation on behalf of, or in the name of the Company, without the Company’s prior written consent. Without limiting the foregoing, the Consultant will not have any right or authority to commit, obligate or bind the Company.
+6. The Consultant will not represent itself as an [agent of the Company](https://github.com/viebel/data-oriented-programming/wiki/Company-agent).
