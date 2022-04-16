@@ -2,7 +2,7 @@
 
 ## Services
 
-Software Consultancy and Development].
+Software Consultancy and Development.
 Consultant shall not devote more than `max hours` hours of actual work per each calendar month (the "Scope of Work") for the provision of the Services unless such deviation was approved in advance and in writing by the Supervising Officer.
 
 ## Supervising Officer
