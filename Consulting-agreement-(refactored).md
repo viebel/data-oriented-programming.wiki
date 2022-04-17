@@ -2,13 +2,7 @@
 
 [Introduction(`Effective Date`, `Company`, `Consultant`)](https://github.com/viebel/data-oriented-programming/wiki/Consulting-agreement-intro)
 
-The consultant shall provide [services](https://github.com/viebel/data-oriented-programming/wiki/Services-provided-by-a-consultant)(`Fee`, `Max hours`) to the company as an [independent contractor](https://github.com/viebel/data-oriented-programming/wiki/Independent-Contractor;-Indemnity), according to those [terms](https://github.com/viebel/data-oriented-programming/wiki/Agreement-terms).
-
-## 4. Compensation
-
-4.1. As the sole consideration for the performance of the Services by the Consultant under this Agreement to the satisfaction of the Company, the Company shall pay the Consultant the fee set forth in Exhibit A (the “Fee”).
-
-4.2. The Fee shall be paid against and conditioned upon receipt by the Company of a duly issued tax invoice issued by the Consultant, which, to the extent the Fee is based on an hourly fee, includes the number of hours spent providing the Services and a description of the Services provided. The Fee shall be paid by the Company to the Consultant as set forth in Exhibit A.
+The consultant shall provide [services](https://github.com/viebel/data-oriented-programming/wiki/Services-provided-by-a-consultant)(`Fee`, `Max hours`) to the company as an [independent contractor](https://github.com/viebel/data-oriented-programming/wiki/Independent-Contractor;-Indemnity), according to those [terms](https://github.com/viebel/data-oriented-programming/wiki/Agreement-terms. The services will be [compensated](https://github.com/viebel/data-oriented-programming/wiki/Compensation).
 
 ## 5. Proprietary Information
 
