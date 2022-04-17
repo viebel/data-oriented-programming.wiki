@@ -2,7 +2,7 @@
 
 [Introduction(`Effective Date`, `Company`, `Consultant`)](https://github.com/viebel/data-oriented-programming/wiki/Consulting-agreement-intro)
 
-The consultant shall provide [services](https://github.com/viebel/data-oriented-programming/wiki/Services-provided-by-a-consultant)(`Fee`, `Max hours`). The consultant will work as an [independent contractor](https://github.com/viebel/data-oriented-programming/wiki/Independent-Contractor;-Indemnity) for the company.
+The consultant shall provide [services](https://github.com/viebel/data-oriented-programming/wiki/Services-provided-by-a-consultant)(`Fee`, `Max hours`) to the company as an [independent contractor](https://github.com/viebel/data-oriented-programming/wiki/Independent-Contractor;-Indemnity).
 
 ## 3. Terms
 
