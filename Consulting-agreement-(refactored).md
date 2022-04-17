@@ -1,6 +1,6 @@
-# CONSULTING AGREEMENT (Effective Date, Company, Consultant, Fee, Max hours)
+# Variables: (Effective Date, Company, Consultant, Fee, Max hours)
 
-The consultant and the company with to regulate their [relationship](https://github.com/viebel/data-oriented-programming/wiki/Consulting-agreement-intro)(`Effective Date`, `Company`, `Consultant`).
+The consultant and the company wish to regulate their [relationship](https://github.com/viebel/data-oriented-programming/wiki/Consulting-agreement-intro)(`Effective Date`, `Company`, `Consultant`).
 
 The consultant shall provide [services](https://github.com/viebel/data-oriented-programming/wiki/Services-provided-by-a-consultant)(`Fee`, `Max hours`) to the company as an [independent contractor](https://github.com/viebel/data-oriented-programming/wiki/Independent-Contractor;-Indemnity), according to those [terms](https://github.com/viebel/data-oriented-programming/wiki/Agreement-terms). The services will be [compensated](https://github.com/viebel/data-oriented-programming/wiki/Compensation).
 
